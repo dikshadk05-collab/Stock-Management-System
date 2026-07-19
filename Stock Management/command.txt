@@ -1,0 +1,3 @@
+javac -cp ".;driver.jar" ProgramName.java
+
+java -cp ".;driver.jar" ProgramName
