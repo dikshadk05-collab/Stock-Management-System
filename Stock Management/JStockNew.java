@@ -1298,7 +1298,7 @@ class SupplierForm extends JFrame implements ActionListener, FocusListener {
         add(p2, BorderLayout.SOUTH);
         getContentPane().setBackground(Color.GRAY);
         try {
-            this.con = DriverManager.getConnection("jdbc:mysql://localhost:3307/stockmanagement", "root", "");
+            this.con = DriverManager.getConnection("jdbc:mysql://localhost:3306/stockmanagement", "root", "YOUR_PASSWORD");
             psi = con.prepareStatement(
                     "insert into supplier (supplier_id, supplier_name, contact_no, city, address, gst_no) values(?,?,?,?,?,?)");
             psm = con.prepareStatement(
@@ -3088,7 +3088,7 @@ public class JStockNew extends JFrame implements ActionListener {
     public JStockNew() {
         super("Stock Transaction System");
         try {
-            con = DriverManager.getConnection("jdbc:mysql://localhost:3307/stockmanagement", "root", "");
+            con = DriverManager.getConnection("jdbc:mysql://localhost:3306/stockmanagement", "root", "YOUR_PASSWORD");
         } catch (Exception e) {
             e.printStackTrace();
             System.out.println("Error con" + e);

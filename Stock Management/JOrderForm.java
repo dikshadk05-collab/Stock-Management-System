@@ -418,8 +418,8 @@ class OrderForm extends JDialog implements ActionListener, FocusListener
             quantity=Integer.parseInt(t14.getText());
         Float rate=Float.parseFloat(t15.getText());
         Float amount=Float.parseFloat(t16.getText());
-`	type=t17.getText();
-            DB.no = no;
+	    type=t17.getText();
+        DB.no = no;
         DB.date=date;
         DB.pid2=pid2;
         DB.id=id;
